@@ -1,4 +1,3 @@
-# Contributing to Ameba 
 The Ameba Arduino/SDK/MicroPython codebase are hosted on GitHub, you can submit new features or bug fixes using Pull Request on Github. Before you do so, please read the **Coding Style** and **Contribution Guideline** section.
 
 ## Code Acceptance
