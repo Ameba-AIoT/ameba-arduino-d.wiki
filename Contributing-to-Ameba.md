@@ -1,4 +1,24 @@
-The Ameba Arduino/SDK/MicroPython codebase are hosted on GitHub, you can submit new features or bug fixes using Pull Request on Github. Before you do so, please read the **Coding Style** and **Contribution Guideline** section.
+Table of Content
+================
+
+- [Table of Content](#table-of-content)
+- [Code Acceptance](#code-acceptance)
+- [Coding Style](#coding-style)
+  - [Naming Conventions](#naming-conventions)
+      - [Classes](#classes)
+      - [Functions](#functions)
+- [Contribution Guideline](#contribution-guideline)
+  - [Reporting Bugs](#reporting-bugs)
+  - [GitHub Pull Requests](#github-pull-requests)
+
+
+<br>
+
+
+
+> :warning: The Ameba Arduino/SDK/MicroPython codebase are hosted on GitHub, you can submit new features or bug fixes using Pull Request on Github. Before you do so, please read the **Coding Style** and **Contribution Guideline** section.
+
+<br>
 
 ## Code Acceptance
 Once submit your pull request, our developers will take a look and comment on the pull request. If all is well and acceptable, your code will be ready for merging into the central development branch.
@@ -30,14 +50,11 @@ Ameba follows the [K&R style -- Variant: 1TBS](https://en.wikipedia.org/wiki/Ind
 * Use lower case letters
 * Words separated by a capital letter of the subsequent work (readDir, getRootPath).
 
-<br>
-<br>
-<br>
-
 ----
 
 <br>
 <br>
+
 
 ## Contribution Guideline
 
@@ -47,24 +64,71 @@ We can only accept contributions through GitHub if you create a pull request fro
 
 Please create separate pull requests for each topic; each pull request needs a clear unity of purpose. In particular, separate code formatting and style changes from functional changes. This makes each pull request’s true contribution clearer, so review is quicker and easier.
 
+<br>
+<br>
+
+
 ### Reporting bugs
 
 You can submit Ameba bugs directly on [GitHub](https://github.com/ambiot). Please submit questions or enhancement requests on the [ forums](https://forum.amebaiot.com/) or on the [Facebook group](https://www.facebook.com/groups/AmebaIoT)
 
 The bug report should be reproducible (fails for others) and specific (where and how it fails). We will close insufficient bug reports.
 
+<br>
+<br>
+
+
 ### GitHub pull requests
+
+#### Categories of PR
+1. Changes pertaining to software only
+2. Changes pertaining to additional hardware
+3. Contributor-maintained features 
+
+<br>
+
+#### - Software PRs
+For the software-only PRs, contents of which should be placed under path as follows, 
+
+https://github.com/ambiot/ambd_arduino/tree/master/Arduino_package/hardware 
+
+Note that code submitted under this path will be actively tested and maintained by the offcial dev. team. 
+
+Please test the new software feature with the latest release version before submitting a PR. Other than that, software PR can be the easiest/fastest to be reviewed and merged.
+
+<br>
+
+#### - Hardware PRs
+For the contributed items that requries extra hardware implementation/products, it is recommended that the contributed content can be saved as a ".ZIP" library which can be easily installed using Arduino IDE's built-in function.
+
+Such libraries should be stored in the path below,
+
+https://github.com/ambiot/ambd_arduino/tree/master/Arduino_zip_libraries
+
+> Detailes of preparing a .ZIP library can be found [here](https://www.arduino.cc/en/Hacking/LibraryTutorial)
+
+
+<br>
+
+#### - Contributors-maintained PRs
+If you have created some features which you would love to actively maintain it, yet still make it known and easily accessible by other community members, you may consider updating your work to the following path in the form of a `readme`
+
+https://github.com/ambiot/ambd_arduino/tree/master/Ameba_misc
+
+Detailes of your work should include,
+1. The purpose/use of this feature
+2. How to use this feature
+3. In which version of SDK was the feature tested
+
+<br>
 
 Pull requests on GitHub have to meet the following requirements to keep the code and commit history clean:
 
 * Commits must always contain a proper description of their content. Start with a concise and sensible one-line description. Then, elaborate on reasoning of the choices made, descriptions for reviewers and other information that might otherwise be lost.
-* You should always write commits that allow publication. They must not contain confidential information, references to private documents, links to intranet locations or rude language.
-* Because we use GitHub, special commit tags that other projects may use, such as “Reviewed-by”, or “Signed-off-by”, are redundant and should be omitted. GitHub tracks who reviewed what and when.
-* All new features and enhancements require documentation, tests and user guides for us to accept them. Please link each pull request to all relevant documentation and test pull requests.
-* Avoid merging commits. (Always rebase when possible.)
-* Avoid force pushing when making review changes, unless you're cleaning up your branch's history once the changes have been approved.
-* Comment in the pull request on every change (rebase or new commits). This helps reviewers to be up to date with changes
-* Smaller pull requests are easier to review and faster to integrate. Use dependencies – split your work by pull request type or functional changes. To add a third-party driver, send it in a separate pull request, and add it as a dependency to your pull request.
+* Because we use GitHub, special commit tags that other projects may use, such as “Reviewed-by”, or “Signed-off-by”, are redundant and should be omitted. 
+* All new features and enhancements require documentation(at least a easy-to-follow `readme`), tests for us to accept them. 
+* Avoid merging commits. (Always rebase whenever possible to keep commit history clean)
+* Smaller pull requests are easier to review and faster to integrate. 
 
 See example here:
 
