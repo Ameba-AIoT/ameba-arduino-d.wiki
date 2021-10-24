@@ -79,18 +79,21 @@ The bug report should be reproducible (fails for others) and specific (where and
 
 
 ### GitHub pull requests
+> ❗ Important: All Pull Requests are to be submitted to `dev` branch, PR to master branch will not be accepted
 
 #### Categories of PR
 1. Changes pertaining to software only
 2. Changes pertaining to additional hardware
 3. Contributor-maintained features 
 
+
+
 <br>
 
 #### - Software PRs
 For the software-only PRs, contents of which should be placed under path as follows, 
 
-https://github.com/ambiot/ambd_arduino/tree/master/Arduino_package/hardware 
+https://github.com/ambiot/ambd_arduino/tree/dev/Arduino_package/hardware 
 
 Note that code submitted under this path will be actively tested and maintained by the official dev. team. 
 
